@@ -1,0 +1,17 @@
+{
+  "name": "uxd-color-contrast-apca-wcag",
+  "displayName": "Accessible Color Palettes Validated Against WCAG 2.2 and APCA (Thiết kế bảng màu đạt chuẩn tương phản WCAG 2.2 và APCA)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-color-contrast-apca-wcag",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Accessible Color Palettes Validated Against WCAG 2.2 and APCA | Thiết kế bảng màu đạt chuẩn tương phản WCAG 2.2 và APCA - Xây dựng và kiểm toán bảng màu UI đáp ứng tỷ lệ tương phản",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-color-contrast-apca-wcag (Thiết kế bảng màu đạt chuẩn tương phản WCAG 2.2 và APCA) to my current task",
+    "Validate inputs and checklist for uxd-color-contrast-apca-wcag"
+  ]
+}
